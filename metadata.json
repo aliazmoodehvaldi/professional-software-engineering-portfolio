@@ -1,0 +1,8 @@
+{
+  "name": "Professional Software Engineering Portfolio",
+  "description": "A high-end, responsive portfolio for a software engineer and cloud architect, featuring a bento-style skills grid, project showcase, and a professional career timeline.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
